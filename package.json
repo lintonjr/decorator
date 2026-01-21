@@ -1,0 +1,17 @@
+{
+  "name": "decorator-simple",
+  "version": "1.0.0",
+  "description": "Projeto simples em Node.js + TypeScript demonstrando o padrão Decorator",
+  "main": "dist/index.js",
+  "type": "commonjs",
+  "scripts": {
+    "dev": "ts-node index.ts",
+    "build": "tsc -p tsconfig.json",
+    "start": "node dist/index.js"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.0.0"
+  }
+}
